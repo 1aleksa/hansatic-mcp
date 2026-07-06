@@ -1,0 +1,34 @@
+{
+	"name": "hansatic-mcp",
+	"version": "1.0.0",
+	"description": "MCP server for the Hansatic packing API — truck & container load optimization for AI agents. Returns physically valid layouts with LDM, linear feet and pallet positions.",
+	"type": "module",
+	"bin": {
+		"hansatic-mcp": "./server.js"
+	},
+	"files": [
+		"server.js",
+		"README.md"
+	],
+	"engines": {
+		"node": ">=18"
+	},
+	"keywords": [
+		"mcp",
+		"modelcontextprotocol",
+		"logistics",
+		"freight",
+		"load-planning",
+		"bin-packing",
+		"container-loading",
+		"truck-loading",
+		"ldm"
+	],
+	"author": "Hansatic <hello@hansatic.com>",
+	"license": "MIT",
+	"homepage": "https://hansatic.com/en/docs",
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.12.0",
+		"zod": "^3.24.0"
+	}
+}
