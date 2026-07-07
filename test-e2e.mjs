@@ -6,7 +6,7 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
 const transport = new StdioClientTransport({
   command: process.execPath,
   args: ['C:/Users/aleks/Desktop/Development/hansatic-website/mcp/server.js'],
-  env: { ...process.env, HANSATIC_API_KEY: process.env.HANSATIC_API_KEY, HANSATIC_BASE_URL: 'http://localhost:5173/api/v1' },
+  env: { ...process.env, HANSATIC_API_KEY: process.env.HANSATIC_API_KEY, HANSATIC_BASE_URL: process.env.HANSATIC_BASE_URL ?? 'http://localhost:5173/api/v1' },
 });
 const client = new Client({ name: 'e2e-test', version: '1.0.0' });
 await client.connect(transport);
